@@ -25,10 +25,7 @@ Uygulamanın çalışması için oluşturduğunuz tercih ve kayıtlar **yalnızc
 - Ziyaret ettiğiniz bu harici web siteleri kendi gizlilik ve çerez politikalarına tabidir.
 - **Bağımsızlık Bildirimi:** Sarraf bağımsız bir yardımcı uygulamadır; **Türk Dil Kurumu (TDK)**, **Kubbealtı Vakfı** ve **Nişanyan Sözlük** ile resmî bir bağlantısı veya ortaklığı yoktur.
 
-## 4. Çevrimdışı Kelime Listesi Lisansı
-Kök tahlilinde yerleşik kelimeleri işaretlemek için kullanılan gömülü kelime listesi (`sozluk.gz`), **Türkçe Vikisözlük (Wiktionary)** ve **Kaikki.org** verilerinden filtrelenip klasik sözcüklerle (`ek_sozluk.txt`) zenginleştirilerek derlenmiştir ve **CC BY-SA 4.0 / GFDL** lisanslarıyla paylaşılır.
-
-## 5. İletişim
+## 4. İletişim
 Sorularınız ve gizlilik bildirimleri için: **KelimelerinSarrafi@gmail.com**
 
 ---
