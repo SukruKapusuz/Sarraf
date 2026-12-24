@@ -1,6 +1,6 @@
 # Sarraf — Gizlilik Politikası (Privacy Policy)
 
-**Son güncelleme:** 11 Aralık 2026  
+**Son güncelleme:** 24 Aralık 2026  
 **Uygulama:** Sarraf (`io.github.sukrukapusuz.sarraf`)  
 **Geliştirici:** Şükrü Kapusuz (`KelimelerinSarrafi@gmail.com`)  
 **Depo:** https://github.com/SukruKapusuz/Sarraf
