@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sarraf — Gizlilik Politikası</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f4f7fa;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #9e4700;
+      --border: #d8e1ea;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1623;
+        --card: #15283d;
+        --text: #ffffff;
+        --muted: #cbd5e1;
+        --accent: #f5820d;
+        --border: #2e4a6b;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 24px 16px;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 24px;
+    }
+    h1 { margin-top: 0; font-size: 1.75rem; }
+    h2 { margin-top: 1.6rem; font-size: 1.15rem; color: var(--accent); }
+    p, li { color: var(--text); }
+    .meta { color: var(--muted); font-size: 0.92rem; }
+    a { color: var(--accent); }
+    hr { border: 0; border-top: 1px solid var(--border); margin: 24px 0; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Sarraf — Gizlilik Politikası</h1>
+    <p class="meta">
+      Son güncelleme: 11 Aralık 2026 · Uygulama Kimliği: <code>io.github.sukrukapusuz.sarraf</code><br>
+      Geliştirici: Şükrü Kapusuz · İletişim: <a href="mailto:KelimelerinSarrafi@gmail.com">KelimelerinSarrafi@gmail.com</a>
+    </p>
+
+    <h2>1. Toplanmayan Veriler</h2>
+    <p>Sarraf tamamen çevrimdışı çalışan bir lügat ve kök tahlili yardımcısıdır. Kişisel bilgi, konum, cihaz veya reklam kimliği toplamaz; uygulama içi analitik, izleme veya reklam SDK'sı içermez ve üçüncü taraflara veri aktarmaz.</p>
+
+    <h2>2. Cihazda Yerel Saklanan Veriler</h2>
+    <ul>
+      <li>Görünüm ve doğrulama ayarları (<code>ayar.json</code>)</li>
+      <li>Arama ve kök tahlili geçmişi (<code>gecmis.json</code> — Geçmiş ekranından silinebilir)</li>
+      <li>Kullanıcının kaydettiği kökler (<code>kokler.json</code>) ve eklediği lügat adresleri (<code>siteler.json</code>)</li>
+    </ul>
+    <p>Bu dosyalar yalnızca kullanıcının kendi cihazında saklanır.</p>
+
+    <h2>3. Harici Sözlükler ve Bağımsızlık Bildirimi</h2>
+    <p>Bir kelimeyi sözlükte açtığınızda cihazınızın web tarayıcısı ilgili adresi açar. Ziyaret edilen siteler kendi gizlilik politikalarına tabidir.</p>
+    <p><strong>Bağımsızlık Bildirimi:</strong> Sarraf bağımsız bir yardımcı uygulamadır; Türk Dil Kurumu (TDK), Kubbealtı Vakfı ve Nişanyan Sözlük ile resmî bir bağlantısı yoktur.</p>
+
+    <hr>
+    <h2>English Summary</h2>
+    <p><strong>Sarraf</strong> does not collect, transmit, or share personal data, analytics, or advertising identifiers. Preferences, history, saved roots, and custom dictionary links remain strictly local on your device. External dictionary searches open in your device's web browser under those sites' own policies. Contact: <a href="mailto:KelimelerinSarrafi@gmail.com">KelimelerinSarrafi@gmail.com</a>.</p>
+  </main>
+</body>
+</html>
